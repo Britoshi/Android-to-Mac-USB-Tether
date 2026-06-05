@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Claude Code local config (contains machine-specific permissions / device serials)
+.claude/
+
+# Downloaded third-party binary (fetched automatically by usb-only.sh)
+bin/
+
+# Rust build artifacts (usb-proxy is built on the phone, not committed)
+usb-proxy/target/
+
+# Runtime state / logs
+*.pid
+*.log
